@@ -1,0 +1,45 @@
+﻿@page
+@model PrivacyModel
+@{
+    ViewData["Title"] = "Privacy Policy";
+}
+
+<!-- Bootstrap-enhanced Privacy Page -->
+<div class="container py-5 min-vh-100 d-flex flex-column justify-content-center">
+    <div class="card shadow-lg border-0">
+        <div class="card-body p-5">
+
+            <h1 class="display-6 text-primary mb-4">
+                🔐 @ViewData["Title"]
+            </h1>
+
+            <p class="lead text-muted mb-4">
+                We value your privacy. This policy outlines how the Campus Management System handles your data.
+            </p>
+
+            <ul class="list-group list-group-flush mb-4">
+                <li class="list-group-item">
+                    <strong>🔒 Data Security:</strong> All student, teacher, and course data is securely stored and encrypted.
+                </li>
+                <li class="list-group-item">
+                    <strong>📊 Usage Tracking:</strong> We only track your usage for improving system performance and reporting.
+                </li>
+                <li class="list-group-item">
+                    <strong>🙋 Consent-Based:</strong> No data is shared with third parties without user consent.
+                </li>
+                <li class="list-group-item">
+                    <strong>🗂️ Data Access:</strong> Only authorized roles (Admin, Teacher, etc.) can access relevant modules.
+                </li>
+                <li class="list-group-item">
+                    <strong>🕒 Session Management:</strong> Inactive users are automatically logged out after a secure timeout.
+                </li>
+            </ul>
+
+            <p class="text-muted">
+                This Privacy Policy is subject to change based on institutional policy updates or compliance with local data protection laws.
+            </p>
+
+            <a href="/" class="btn btn-primary mt-4">🏠 Back to Dashboard</a>
+        </div>
+    </div>
+</div>

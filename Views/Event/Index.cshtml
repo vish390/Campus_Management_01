@@ -1,0 +1,26 @@
+﻿@model IEnumerable<CampusManagement.Models.Event>
+
+@{
+    ViewData["Title"] = "Upcoming Events";
+}
+
+<h1 class="mb-4">Upcoming Events</h1>
+
+<div class="row">
+    @foreach (var evt in Model)
+    {
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 shadow-sm">
+                <img src="@evt.ImageUrl" class="card-img-top" alt="@evt.Title" />
+                <div class="card-body">
+                    <h5 class="card-title">@evt.Title</h5>
+                    <p class="card-text">@evt.Description</p>
+                    <p><strong>Date:</strong> @evt.Date</p>
+                    <p><strong>Location:</strong> @evt.Location</p>
+                    <p><span class="badge bg-primary">@evt.EventType</span></p>
+                    <a href="@evt.RegistrationLink" class="btn btn-success">Register</a>
+                </div>
+            </div>
+        </div>
+    }
+</div>
